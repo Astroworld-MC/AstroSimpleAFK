@@ -1,0 +1,20 @@
+# AstroSimpleAFK Configuration
+# https://astroworldmc.com
+
+# Time in seconds before a player is marked as AFK
+timeout-seconds: 300
+
+# Prefix shown in tab list and above name when AFK
+# Supports & color codes
+afk-prefix: "&7[AFK] "
+
+# Whether to broadcast AFK/return messages in chat
+broadcast-enabled: true
+
+# Message broadcast when a player goes AFK
+# %player% = player name
+broadcast-afk-message: "&7%player% is now AFK."
+
+# Message broadcast when a player returns from AFK
+# %player% = player name
+broadcast-return-message: "&7%player% is no longer AFK."
